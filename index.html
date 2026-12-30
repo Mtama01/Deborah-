@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>For Deborah — From Mtama</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="stage" id="stage">
+    <canvas id="scene" aria-label="2D animated love card"></canvas>
+
+    <!-- Background music (place your own MP3 named song.mp3 in this same folder) -->
+    <audio id="bgMusic" src="song.mp3" loop preload="auto"></audio>
+
+    <!-- Subtle top slide indicator -->
+    <nav class="progress-bar" aria-label="Slide navigation" id="progressBar"></nav>
+
+    <!-- Subtle music toggle button -->
+    <button type="button" class="music-btn" id="musicBtn" aria-label="Play or pause music" aria-pressed="false" title="Toggle music">
+      <span class="eq-bars" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </span>
+      <span class="music-label" id="musicLabel">Music</span>
+    </button>
+
+    <div class="overlay">
+      <!-- Slide 0: Intro screen "ÂME SOEUR" -->
+      <div class="intro-slide-layer visible" id="introLayer">
+        <div class="intro-card">
+          <h1 class="ame-title" aria-label="ÂME SOEUR">
+            <span class="ame-word">
+              <span class="ame-char">Â</span><span class="ame-char">M</span><span class="ame-char">E</span>
+            </span>
+            <span class="ame-word">
+              <span class="ame-char">S</span><span class="ame-char">O</span><span class="ame-char">E</span><span class="ame-char">U</span><span class="ame-char">R</span>
+            </span>
+          </h1>
+          <div class="ame-line" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <!-- Slide 3 letter message rising from the open envelope -->
+      <div class="letter-text-layer" id="letterLayer">
+        <p class="letter-message">
+          Deborah I really love U and thanks for making my year a nice one
+        </p>
+        <span class="letter-heart" aria-hidden="true">&#10084;</span>
+      </div>
+
+      <!-- Slide 6: "I like you alot" -->
+      <div class="slide-six-layer" id="slideSixLayer">
+        <div class="like-words" aria-label="I like you alot">
+          <span class="word">I</span>
+          <span class="word">like</span>
+          <span class="word">you</span>
+          <span class="word">alot</span>
+        </div>
+        <div class="like-underline" aria-hidden="true"></div>
+        <div class="like-dots" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+
+      <!-- Slide 7: 3D-projected particle rose convergence, bloom & reflection -->
+      <div class="slide-seven-layer" id="slideSevenLayer">
+        <p class="bloom-caption">UR THE BEST</p>
+      </div>
+
+      <!-- Slide 8: Final 2D slide -->
+      <div class="final-slide-layer" id="finalLayer">
+        <div class="final-card">
+          <h1 class="final-title">Happy New Year babe</h1>
+          <div class="final-divider" aria-hidden="true">
+            <span class="divider-line left"></span>
+            <span class="divider-heart">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="#ffffff" aria-hidden="true">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+              </svg>
+            </span>
+            <span class="divider-line right"></span>
+          </div>
+          <p class="final-signature">your boyfriend Mtama</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom pill controls -->
+    <div class="controls">
+      <button type="button" class="pill-btn secondary hidden" id="prevBtn" aria-label="Previous slide">
+        &#8249;
+      </button>
+      <button type="button" class="pill-btn" id="nextBtn">
+        Next &#8250;
+      </button>
+      <button type="button" class="pill-btn hidden" id="replayBtn">
+        Replay &#8635;
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
